@@ -1,30 +1,77 @@
 <!DOCTYPE html>
-<html lang="id">
-<head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>PUNAKAWAN – Pusat Layanan KUA Wuluhan (alamat baru)</title>
+<html lang="id"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PUNAKAWAN telah pindah alamat – kuawuluhan.vercel.app</title>
 <meta name="theme-color" content="#0f3a23">
+<meta name="robots" content="noindex,follow">
 <link rel="canonical" href="https://kuawuluhan.vercel.app/">
-<meta http-equiv="refresh" content="3;url=https://kuawuluhan.vercel.app/">
-<script>
-/* Alamat lama: bawa pengunjung ke alamat baru, termasuk ?admin dan bagian # */
-location.replace("https://kuawuluhan.vercel.app/" + location.search + location.hash);
-</script>
+<noscript><meta http-equiv="refresh" content="8;url=https://kuawuluhan.vercel.app/"></noscript>
 <style>
-html,body{height:100%;margin:0}
-body{display:grid;place-items:center;background:#0f3a23;color:#fff;font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;text-align:center;padding:24px;box-sizing:border-box}
-main{max-width:420px}
-h1{font-size:1.25rem;margin:0 0 10px}
-p{margin:0 0 18px;line-height:1.5;color:#cfe9da}
-a{display:inline-block;background:#c9a227;color:#0f3a23;font-weight:700;text-decoration:none;padding:12px 22px;border-radius:12px}
-</style>
-</head>
-<body>
-<main>
-<h1>PUNAKAWAN telah pindah alamat</h1>
-<p>Anda akan dialihkan ke alamat baru. Jika tidak berpindah otomatis, ketuk tombol di bawah.</p>
-<a href="https://kuawuluhan.vercel.app/">Buka kuawuluhan.vercel.app</a>
-</main>
-</body>
-</html>
+:root{--hj:#0f3a23;--hj2:#1b6b3f;--em:#e3b93c;--tx:#f4fbf6;--re:#b8d8c4}
+html,body{margin:0;min-height:100%}
+body{min-height:100vh;display:grid;place-items:center;padding:24px;box-sizing:border-box;background:radial-gradient(120% 80% at 50% 0%,#1b6b3f 0%,#0f3a23 55%,#0a2a19 100%);color:var(--tx);font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+.k{width:100%;max-width:400px;text-align:center}
+.pgm{display:inline-flex;align-items:center;gap:8px;margin-bottom:26px;background:rgba(227,185,60,.16);border:1px solid rgba(227,185,60,.55);color:var(--em);font-weight:800;font-size:.78rem;letter-spacing:.12em;text-transform:uppercase;padding:7px 16px;border-radius:99px}
+.pgm svg{width:20px;height:20px;flex:none}
+.sirine{position:relative;width:64px;height:64px;margin:0 auto 34px;border-radius:50%;display:grid;place-items:center;background:var(--em);color:var(--hj)}
+.sirine::before,.sirine::after{content:"";position:absolute;inset:0;border-radius:50%;border:2px solid var(--em);opacity:0;animation:gema 1.8s ease-out infinite}
+.sirine::after{animation-delay:.6s}
+@keyframes gema{0%{transform:scale(1);opacity:.7}100%{transform:scale(2.3);opacity:0}}
+.sirine svg{animation:goyang 1.8s ease-in-out infinite;transform-origin:50% 60%}
+@keyframes goyang{0%,60%,100%{transform:rotate(0)}10%{transform:rotate(-14deg)}20%{transform:rotate(12deg)}30%{transform:rotate(-9deg)}40%{transform:rotate(6deg)}50%{transform:rotate(-3deg)}}
+.sirine svg{width:36px;height:36px}
+.logo{width:112px;height:112px;border-radius:28px;box-shadow:0 10px 30px rgba(0,0,0,.4);margin:0 auto 22px;display:block}
+h1{font-size:1.4rem;margin:0 0 8px;font-weight:800;letter-spacing:.2px}
+.sub{margin:0 0 22px;color:var(--tx);line-height:1.5;font-size:1.12rem;font-weight:600}
+.alamat{background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.18);border-radius:16px;padding:14px 16px;margin:0 0 22px}
+.alamat small{display:block;color:var(--re);font-size:.74rem;letter-spacing:.08em;text-transform:uppercase;margin-bottom:4px}
+.alamat b{color:var(--em);font-size:1.12rem;word-break:break-all}
+.hm{position:relative;width:96px;height:96px;margin:0 auto 14px}
+.hm svg{width:96px;height:96px;transform:rotate(-90deg)}
+.hm circle{fill:none;stroke-width:7}
+.hm .l{stroke:rgba(255,255,255,.15)}.hm .p{stroke:var(--em);stroke-linecap:round;stroke-dasharray:264;stroke-dashoffset:0;animation:habis 5s linear forwards}
+@keyframes habis{to{stroke-dashoffset:264}}
+@media (prefers-reduced-motion:reduce){.sirine::before,.sirine::after,.sirine svg{animation:none}}
+.hm span{position:absolute;inset:0;display:grid;place-items:center;font-size:2rem;font-weight:800}
+.ket{margin:0 0 20px;color:var(--re);font-size:.9rem}
+.btn{display:block;background:var(--em);color:var(--hj);font-weight:800;text-decoration:none;padding:14px 22px;border-radius:14px;font-size:1rem}
+.cat{margin:20px 0 0;color:var(--re);font-size:.8rem;line-height:1.5;opacity:.9}
+
+@media (min-width:860px){
+ body{padding:32px}
+ .k{max-width:920px;display:grid;grid-template-columns:1fr 1.15fr;align-items:center;gap:0;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.14);border-radius:28px;box-shadow:0 24px 70px rgba(0,0,0,.4);overflow:hidden;text-align:center}
+ .kiri{padding:44px 32px;background:radial-gradient(90% 80% at 50% 30%,rgba(227,185,60,.14),transparent 70%);border-right:1px solid rgba(255,255,255,.12);height:100%;box-sizing:border-box;display:flex;flex-direction:column;align-items:center;justify-content:center}
+ .kiri .sirine{margin-bottom:36px}
+ .logo{width:140px;height:140px;border-radius:34px;margin:0}
+ .kanan{padding:44px 48px}
+ .sub{font-size:1.3rem}
+ .hm{margin-top:6px}
+ .btn{max-width:320px;margin:0 auto}
+}
+@media (max-height:620px) and (orientation:landscape){
+ body{padding:14px}.pgm{margin-bottom:12px}.sirine{margin-bottom:16px!important;width:48px;height:48px}.sirine svg{width:28px;height:28px}
+ .logo{width:84px;height:84px;margin-bottom:0}.kiri{padding:20px}.kanan{padding:20px 28px}.sub{font-size:1rem;margin-bottom:12px}.alamat{margin-bottom:12px;padding:10px}.hm{width:72px;height:72px;margin-bottom:6px}.hm svg{width:72px;height:72px}.hm span{font-size:1.5rem}.ket{margin-bottom:10px}.cat{margin-top:10px}
+}
+</style></head><body><main class="k">
+<div class="kiri"><div class="pgm">Pengumuman</div><div class="sirine"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M10.3 3.9 1.8 18a2 2 0 0 0 1.7 3h17a2 2 0 0 0 1.7-3L13.7 3.9a2 2 0 0 0-3.4 0z"/><path d="M12 9v4"/><path d="M12 17h.01"/></svg></div>
+<img class="logo" src="https://kuawuluhan.vercel.app/icon-192.png" alt=""></div>
+<div class="kanan">
+<p class="sub">Pusat Layanan KUA Wuluhan kini ada di alamat baru. Anda akan dialihkan otomatis.</p>
+<div class="alamat"><small>Alamat baru</small><b>kuawuluhan.vercel.app</b></div>
+<div class="hm"><svg viewBox="0 0 96 96"><circle class="l" cx="48" cy="48" r="42"/><circle class="p" cx="48" cy="48" r="42"/></svg><span id="ang">5</span></div>
+<p class="ket"><span id="ket">Dialihkan dalam 5 detik…</span></p>
+<a class="btn" id="buka" href="https://kuawuluhan.vercel.app/">Buka sekarang</a>
+<p class="cat">Sudah memasang aplikasinya di HP? Setelah pindah, pasang ulang dari alamat baru agar tetap mendapat pembaruan.</p>
+</div></main><script>
+/* Alamat lama: tampilkan pemberitahuan, hitung mundur 5 detik, lalu pindah ke alamat baru (?admin dan # ikut dibawa) */
+(function(){
+  var tujuan = "https://kuawuluhan.vercel.app/" + location.search + location.hash, sisa = 5;
+  var ang = document.getElementById("ang"), ket = document.getElementById("ket"), btn = document.getElementById("buka");
+  btn.href = tujuan;
+  var t = setInterval(function(){
+    sisa--;
+    if (sisa <= 0) { clearInterval(t); ang.textContent = "0"; ket.textContent = "Mengalihkan…"; location.replace(tujuan); return; }
+    ang.textContent = sisa; ket.textContent = "Dialihkan dalam " + sisa + " detik…";
+  }, 1000);
+})();
+</script>
+</body></html>
